@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .main{
+            display: block;
+            position: absolute;
+            top: 10px;
+            margin: 0 auto;
+        }
+        .main1box{
+            box-sizing: content-box;
+            gap: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo{
+            width: 120px;
+            height: 40px;
+        }
+        .search{
+            border: 1px solid #ccc;
+            border-radius: 15px;
+            padding: 5px 15px;
+            font-size: 16px;
+            box-sizing: border-box;
+            width: 500px;
+            height: 35px;
+        }
+        .logo1{
+            width: 90px;
+            height: 50px;
+            text-align: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .logo1:hover{
+            color:rgb(0, 161, 0) ;
+        }
+        .logo2{
+            width: 70px;
+            height: 50px;
+            margin-left: -20px;
+            cursor: pointer;
+            text-align: center;
+            justify-content: center;
+        }
+        .logo2:hover{
+            color:rgb(0, 161, 0) ;
+        }
+
+        .kirish{
+            border: 1px solid rgb(0, 161, 0);
+            box-sizing: content-box;
+            padding: 10px 20px;
+            border-radius: 10px;
+            color: rgb(0, 161, 0);
+            cursor: pointer;
+        }
+        .kirish:hover{
+            filter: blur(0.5px);
+        }
+
+        .nav{
+            cursor: pointer;
+            box-sizing: content-box;
+            margin-top: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+        }
+        .nav1{
+            box-sizing: content-box;
+            padding: 0px 20px;
+
+        }
+        .karusel{
+            margin-top: 50px;
+            width: 1300px;
+            height: 500px;
+            position: absolute;
+        }
+        .between{
+            display: flex;
+            justify-content: space-between;
+            width: 1300px;
+            height: 50px;
+            margin-top: 650px;
+        }
+        .minibox{
+            cursor: pointer;
+            display: flex;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            padding: 23px;
+            justify-content: end;
+            align-items: center;
+        }
+        .star{
+            justify-content: space-between;
+            display: flex;
+        }
+        .sell1{
+            cursor: pointer;
+            position: absolute;
+            margin-top: 1200px;
+            margin-left: -1000px;
+        }
+        .sell2{
+            cursor: pointer;
+            position: absolute;
+            margin-top: 1200px;
+            margin-left: -340px;
+        }
+        .sell3{
+            cursor: pointer;
+            position: absolute;
+            margin-top: 1200px;
+            margin-left: 340px;
+        }
+        .sell4{
+            cursor: pointer;
+            position: absolute;
+            margin-top: 1200px;
+            margin-left: 1020px;
+        }
+        .sell5{
+            cursor: pointer;
+            position: absolute;
+            margin-top: 2200px;
+            margin-left: -1000px;
+        }
+        .sell6{
+            cursor: pointer;
+            position: absolute;
+            margin-top: 2200px;
+            margin-left: -340px;
+        }
+        .sell7{
+            cursor: pointer;
+            position: absolute;
+            margin-top: 2200px;
+            margin-left: 340px;
+        }
+        .sell8{
+            cursor: pointer;
+            position: absolute;
+            margin-top: 2200px;
+            margin-left: 1020px;
+        }
+        .sell1, .sell2, .sell3, .sell4, .sell5, .sell6, .sell7, .sell8{
+            transition: 0.3s;
+        }
+        .sell1:hover, .sell2:hover, .sell3:hover, .sell4:hover, .sell5:hover, .sell6:hover, .sell7:hover, .sell8:hover{
+            box-shadow: 1px 1px 10px rgb(0, 161, 0);
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        .sell1 a, .sell2 a, .sell3 a, .sell4 a, .sell5 a, .sell6 a, .sell7 a, .sell8 a{
+            background-color: rgb(0, 161, 0);
+            border: none;
+            border-radius: 10px;
+            
+        }
+        
+    </style>
+</head>
+<body>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    
+    <div class="main">
+        <header class="main1box">
+        <img src="logomain.png" alt="logo" class="logo">
+        <p> 
+           <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample" style="background-color: rgb(0, 161, 0); margin-top: 15px; border: none; border-radius: 10px;"> 
+                <i class="fa-solid fa-bars"></i> Katolog
+            </button>
+        </p>
+
+          <input type="search" placeholder="Search..." class="search"> <i class="fa-solid fa-microphone" style="color: rgb(0, 161, 0); margin-left: -15px;"></i>   
+
+          <p> 
+           <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseWidthExample" aria-expanded="false" aria-controls="collapseWidthExample" style="background-color: rgb(0, 161, 0); margin-top: 15px; border: none; border-radius: 10px;"> 
+                <i class="fa-solid fa-bag-shopping"></i> Sotishni Xohlaysizmi?
+            </button>
+        </p>
+
+        <div class="logo1"> <i class="fa-solid fa-heart" style="font-size: larger;"></i>Tanlanganlar</div>
+        <div class="logo2"> <i class="fa-solid fa-cart-shopping"></i><br> Savat</div>
+
+        <div class="kirish">Kirish</div>
+    </header>
+    </div>
+    
+
+    <div class="nav">
+       <div class="nav1"><i class="fa-solid fa-bullhorn" style="color: blueviolet;"></i> Reklama Berish</div>
+       <div class="nav1"><i class="fa-solid fa-arrow-up" style="color: blue;"></i> TOP Mahsulotlar</div>
+       <div class="nav1"><i class="fa-solid fa-percent" style="color: rgb(0, 161, 0);"></i> Katta Chegirmalar</div>
+       <div class="nav1"><i class="fa-solid fa-plus" style="color: green;"></i> Yangi Mahsulotlar</div>
+       <div class="nav1"><i class="fa-solid fa-money-bill-trend-up" style="color: blueviolet;"></i> Arzon Narxlar</div>
+       <div class="nav1"><i class="fa-solid fa-calendar-days" style="color: blueviolet;"></i> Muddatli To'lov</div>
+       <div class="nav1"><i class="fa-solid fa-hand-point-up" style="color: rgb(114, 190, 0);"></i> Mijozlar Tanlovi</div>
+    </div>
+
+    <div class="karusel">
+        <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner" style="border-radius: 20px;">
+    <div class="carousel-item active">
+      <img src="carousel1.png" class="d-block w-100" alt="carousel">
+    </div>
+    <div class="carousel-item">
+      <img src="carousel2.png" class="d-block w-100" alt="carousel">
+    </div>
+    <div class="carousel-item">
+      <img src="carousel3.png" class="d-block w-100" alt="carousel">
+    </div>
+    <div class="carousel-item">
+      <img src="carousel4.png" class="d-block w-100" alt="carousel">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </div>
+
+    <div class="between"><h1>TOP Mahsulotlar</h1> <p class="minibox">Barchasi</p></div>
+
+    <!-- sell 1 -->
+    <div class="sell1">
+        <div class="card" style="width: 18rem; padding: 10px; box-shadow: 1px 1px 5px rgb(154, 207, 49);">
+  <img src="sell1.jpeg" class="card-img-top" alt="sell">
+
+  <div class="card-body">
+    <h5 class="card-title">MOTOSKILL KN250ZH-X2</h5>
+    <p class="card-text">34 000 000 so'm </p>
+    
+    <div class="star">
+        <div class="star-rating">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+            <i class="far fa-star text-warning"></i>
+        </div>
+        <div class="seen"><i class="fa-solid fa-eye"></i> 149</div>
+    </div>
+
+  </div>
+  <a href="#" class="btn btn-primary">Savatga</a>
+</div>
+    </div>
+
+    <!-- Sell 2 -->
+    <div class="sell2">
+        <div class="card" style="width: 18rem; padding: 10px; box-shadow: 1px 1px 5px rgb(154, 207, 49);">
+  <img src="sell2.jpeg" class="card-img-top" alt="sell" style="height: 260px;">
+
+  <div class="card-body">
+    <h5 class="card-title">MOTOSKILL KN250ZH-L9</h5>
+    <p class="card-text">28 000 000 so'm </p>
+    
+    <div class="star">
+        <div class="star-rating">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+            <i class="far fa-star text-warning"></i>
+        </div>
+        <div class="seen"><i class="fa-solid fa-eye"></i> 133</div>
+    </div>
+
+  </div>
+  <a href="#" class="btn btn-primary">Savatga</a>
+</div>
+    </div>
+
+    <!-- Sell 3 -->
+    <div class="sell3">
+        <div class="card" style="width: 18rem; padding: 10px; box-shadow: 1px 1px 5px rgb(154, 207, 49);">
+  <img src="sell3.jpeg" class="card-img-top" alt="sell" style="height: 260px;">
+
+  <div class="card-body">
+    <h5 class="card-title">Elektrotritsikllar</h5>
+    <p class="card-text">34 000 000 so'm </p>
+    
+    <div class="star">
+        <div class="star-rating">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+            <i class="far fa-star text-warning"></i>
+        </div>
+        <div class="seen"><i class="fa-solid fa-eye"></i> 160</div>
+    </div>
+
+  </div>
+  <a href="#" class="btn btn-primary">Savatga</a>
+</div>
+    </div>
+
+    <!-- Sell 4 -->
+    <div class="sell4">
+        <div class="card" style="width: 18rem; padding: 10px; box-shadow: 1px 1px 5px rgb(154, 207, 49);">
+  <img src="sell4.jpg" class="card-img-top" alt="sell" style="height: 210px;">
+
+  <div class="card-body">
+    <h5 class="card-title">Uch G'ildirakli Yuk Tashishga Mo'ljallangan Motosikllar</h5>
+    <p class="card-text">28 100 000 so'm </p>
+    
+    <div class="star">
+        <div class="star-rating">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+            <i class="far fa-star text-warning"></i>
+        </div>
+        <div class="seen"><i class="fa-solid fa-eye"></i> 1498</div>
+    </div>
+
+  </div>
+  <a href="#" class="btn btn-primary">Savatga</a>
+</div>
+    </div>
+
+    <!-- Sell 5 -->
+     <div class="sell5">
+        <div class="card" style="width: 18rem; padding: 10px; box-shadow: 1px 1px 5px rgb(154, 207, 49);">
+  <img src="sell5.jpg" class="card-img-top" alt="sell" style="height: 260px;">
+
+  <div class="card-body">
+    <h5 class="card-title">MOTOSKILL TJ-XY</h5>
+    <p class="card-text">9 500 000 so'm </p>
+    
+    <div class="star">
+        <div class="star-rating">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+            <i class="far fa-star text-warning"></i>
+        </div>
+        <div class="seen"><i class="fa-solid fa-eye"></i> 171</div>
+    </div>
+
+  </div>
+  <a href="#" class="btn btn-primary">Savatga</a>
+</div>
+    </div>
+
+    <!-- Sell 6 -->
+     <div class="sell6">
+        <div class="card" style="width: 18rem; padding: 10px; box-shadow: 1px 1px 5px rgb(154, 207, 49);">
+  <img src="sell6.jpg" class="card-img-top" alt="sell" style="height: 210px;">
+
+  <div class="card-body">
+    <h5 class="card-title">Uch G'ildirakli Yuk Tashishga Mo'ljallangan Motosikllar</h5>
+    <p class="card-text">31 750 000 so'm </p>
+    
+    <div class="star">
+        <div class="star-rating">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+            <i class="far fa-star text-warning"></i>
+        </div>
+        <div class="seen"><i class="fa-solid fa-eye"></i> 2668</div>
+    </div>
+
+  </div>
+  <a href="#" class="btn btn-primary">Savatga</a>
+</div>
+    </div>
+
+    <!-- Sell 7 -->
+     <div class="sell7">
+        <div class="card" style="width: 18rem; padding: 10px; box-shadow: 1px 1px 5px rgb(154, 207, 49);">
+  <img src="sell7.png" class="card-img-top" alt="sell" style="height: 210px;">
+
+  <div class="card-body">
+    <h5 class="card-title">Uch G'ildirakli Yuk Tashishga Mo'ljallangan Motosikllar</h5>
+    <p class="card-text">31 500 000 so'm </p>
+    
+    <div class="star">
+        <div class="star-rating">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+            <i class="far fa-star text-warning"></i>
+        </div>
+        <div class="seen"><i class="fa-solid fa-eye"></i> 1152</div>
+    </div>
+
+  </div>
+  <a href="#" class="btn btn-primary">Savatga</a>
+</div>
+    </div>
+
+    <!-- Sell 8 -->
+     <div class="sell8">
+        <div class="card" style="width: 18rem; padding: 10px; box-shadow: 1px 1px 5px rgb(154, 207, 49);">
+  <img src="sell8.jpeg" class="card-img-top" alt="sell" style="height: 260px;">
+
+  <div class="card-body">
+    <h5 class="card-title">MOTOSKILL KN200ZH-Q3</h5>
+    <p class="card-text">31 000 000 so'm </p>
+    
+    <div class="star">
+        <div class="star-rating">
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star text-warning"></i>
+            <i class="fas fa-star-half-alt text-warning"></i>
+            <i class="far fa-star text-warning"></i>
+        </div>
+        <div class="seen"><i class="fa-solid fa-eye"></i> 147</div>
+    </div>
+
+  </div>
+  <a href="#" class="btn btn-primary">Savatga</a>
+</div>
+    </div>
+
+    
+</body>
+</html>
